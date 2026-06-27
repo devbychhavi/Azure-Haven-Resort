@@ -1,0 +1,598 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#081225;
+color:white;
+overflow-x:hidden;
+}
+
+a{
+text-decoration:none;
+}
+
+/*hero*/
+
+.booking-hero{
+
+height:70vh;
+
+background:
+linear-gradient(
+rgba(0,0,0,.45),
+rgba(0,0,0,.65)
+),
+url("hero1.2.png");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+text-align:center;
+
+position:relative;
+}
+
+.booking-content{
+
+max-width:900px;
+padding:20px;
+}
+
+.booking-tag{
+
+color:#D4AF37;
+
+letter-spacing:5px;
+
+font-size:.9rem;
+
+display:block;
+
+margin-bottom:25px;
+}
+
+.booking-content h1{
+
+font-size:5rem;
+
+font-family:'Playfair Display',serif;
+
+margin-bottom:20px;
+}
+
+.booking-content p{
+
+font-size:1.1rem;
+
+line-height:1.8;
+
+color:#e5e7eb;
+}
+
+/*booking*/
+
+.booking-section{
+
+padding:100px 8%;
+
+background:#081225;
+}
+
+.booking-container{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:60px;
+
+align-items:start;
+}
+
+/*left*/
+
+.booking-left h2{
+
+font-size:3rem;
+
+font-family:'Playfair Display',serif;
+
+margin-bottom:20px;
+}
+
+.booking-left p{
+
+color:#cbd5e1;
+
+line-height:1.8;
+
+margin-bottom:40px;
+}
+
+/*room cards*/
+.room-card img{
+
+width:100%;
+
+height:180px;
+
+object-fit:cover;
+
+border-radius:15px;
+
+display:block;
+
+margin-bottom:20px;
+}
+
+.room-options{
+
+display:flex;
+flex-direction:column;
+
+gap:20px;
+}
+
+.room-card{
+
+overflow:hidden;
+
+padding:0;
+
+background:rgba(255,255,255,.03);
+
+border:1px solid rgba(255,255,255,.08);
+
+border-radius:20px;
+}
+
+
+.room-card:hover{
+
+transform:translateY(-5px);
+
+border-color:#D4AF37;
+}
+
+.room-card.active{
+
+border:2px solid #D4AF37;
+
+background:rgba(212,175,55,.08);
+}
+
+.room-card h3{
+
+margin-bottom:10px;
+
+font-family:'Playfair Display',serif;
+}
+
+.room-card p{
+
+color:#D4AF37;
+}
+
+/*luxury form*/
+.booking-form-box{
+
+background:rgba(255,255,255,.04);
+
+border:1px solid rgba(255,255,255,.08);
+
+backdrop-filter:blur(15px);
+
+padding:40px;
+
+border-radius:30px;
+}
+
+.room-card h3,
+.room-card span,
+.room-card p{
+
+padding-left:25px;
+padding-right:25px;
+}
+
+.room-card p{
+
+padding-bottom:25px;
+}
+
+/*inputs*/
+
+.form-group input,
+.form-row input,
+.form-row select,
+textarea{
+
+width:100%;
+
+padding:18px;
+
+background:rgba(255,255,255,.05);
+
+border:1px solid rgba(255,255,255,.08);
+
+border-radius:15px;
+
+color:white;
+
+margin-bottom:20px;
+
+outline:none;
+}
+
+.form-row{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:20px;
+}
+
+textarea{
+
+resize:none;
+}
+
+/*price box*/
+.price-box{
+
+background:rgba(212,175,55,.08);
+
+border:1px solid rgba(212,175,55,.25);
+
+padding:25px;
+
+border-radius:20px;
+
+margin:25px 0;
+
+text-align:center;
+}
+
+.book-btn:disabled{
+
+background:#4b5563;
+
+cursor:not-allowed;
+
+box-shadow:none;
+
+transform:none;
+
+color:#cbd5e1;
+}
+
+.book-btn:disabled{
+
+background:#4b5563;
+
+cursor:not-allowed;
+
+opacity:.6;
+}
+
+.price-box small{
+
+display:block;
+
+margin-top:10px;
+
+font-size:1rem;
+
+color:#cbd5e1;
+}
+
+.price-box h3{
+
+margin-bottom:10px;
+}
+
+.price-box p{
+
+font-size:2rem;
+
+color:#D4AF37;
+
+font-weight:700;
+}
+
+/*book button*/
+.book-btn{
+
+width:100%;
+
+padding:18px;
+
+background:#D4AF37;
+
+color:#081225;
+
+font-weight:700;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+transition:.4s;
+}
+
+.book-btn:hover{
+
+transform:translateY(-5px);
+
+box-shadow:
+0 15px 35px rgba(212,175,55,.35);
+}
+
+select{
+
+color:white;
+
+background:#1e293b;
+}
+
+select option{
+
+background:#ffffff;
+
+color:#000000;
+}
+
+select option{
+
+background:#1e293b;
+
+color:white;
+}
+
+.phone-group{
+
+display:flex;
+
+gap:15px;
+
+margin-bottom:20px;
+}
+
+.phone-group select{
+
+width:140px;
+
+padding:18px;
+
+background:rgba(255,255,255,.05);
+
+border:1px solid rgba(255,255,255,.08);
+
+border-radius:15px;
+
+color:white;
+
+outline:none;
+}
+.iti{
+width:100%;
+margin-bottom:20px;
+}
+
+.iti input{
+
+width:100%;
+
+height:62px;
+
+padding-left:95px !important;
+
+background:rgba(255,255,255,.05);
+
+border:1px solid rgba(255,255,255,.08);
+
+border-radius:15px;
+
+color:white;
+}
+
+.iti__selected-country{
+
+padding-left:15px;
+}
+
+.iti__country-list{
+
+background:#14213d;
+
+color:white;
+
+max-height:300px;
+}
+
+/*success modal*/
+
+.success-modal{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,.75);
+
+backdrop-filter:blur(8px);
+
+display:none;
+
+justify-content:center;
+align-items:center;
+
+z-index:9999;
+}
+
+.success-box{
+
+width:450px;
+
+background:#0f1c34;
+
+padding:50px;
+
+border-radius:30px;
+
+text-align:center;
+
+border:1px solid rgba(212,175,55,.3);
+
+box-shadow:
+0 0 60px rgba(212,175,55,.2);
+}
+
+.success-icon{
+
+width:90px;
+height:90px;
+
+margin:auto;
+
+border-radius:50%;
+
+background:#D4AF37;
+
+color:#081225;
+
+font-size:45px;
+
+font-weight:700;
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+margin-bottom:25px;
+}
+
+.success-box h2{
+
+font-family:'Playfair Display',serif;
+
+font-size:2.2rem;
+
+margin-bottom:15px;
+}
+
+.success-box p{
+
+color:#cbd5e1;
+
+line-height:1.8;
+
+margin-bottom:25px;
+}
+
+.success-box button{
+
+padding:15px 35px;
+
+background:#D4AF37;
+
+border:none;
+
+border-radius:50px;
+
+font-weight:600;
+
+cursor:pointer;
+}
+
+
+
+
+
+
+
+
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width:768px){
+
+.booking-container{
+grid-template-columns:1fr;
+gap:40px;
+}
+
+.booking-section{
+padding:60px 20px;
+}
+
+.booking-content h1{
+font-size:2.8rem;
+}
+
+.booking-left h2{
+font-size:2.2rem;
+}
+
+.booking-form-box{
+padding:25px;
+}
+
+.form-row{
+grid-template-columns:1fr;
+gap:0;
+}
+
+.room-card img{
+height:220px;
+}
+
+/* Phone Input */
+
+.iti{
+width:100%;
+}
+
+.iti input{
+width:100%;
+height:58px;
+padding-left:90px !important;
+font-size:16px;
+}
+
+.iti__selected-country{
+padding-left:12px;
+}
+
+.iti__country-list{
+width:280px;
+}
+
+/* Success Modal */
+
+.success-box{
+width:90%;
+padding:30px 20px;
+}
+
+.success-box h2{
+font-size:1.8rem;
+}
+
+}

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/intl-tel-input@23.8.0/build/css/intlTelInput.css">
+
+<title>Book Your Stay | Azure Haven</title>
+
+<link rel="stylesheet" href="booking.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<section class="booking-hero">
+
+<div class="overlay"></div>
+
+<div class="booking-content">
+
+<span class="booking-tag">
+LUXURY RESERVATION
+</span>
+
+<h1>
+Book Your Dream Escape
+</h1>
+
+<p>
+Reserve your stay at Azure Haven and experience
+unmatched luxury, breathtaking ocean views and
+world-class hospitality.
+</p>
+
+</div>
+
+</section>
+
+<section class="booking-section">
+
+<div class="booking-container">
+
+<div class="booking-left">
+
+<h2>
+Reserve Your Stay
+</h2>
+
+<p>
+Select your preferred dates and accommodations.
+Our luxury concierge team will ensure every
+detail is perfectly arranged.
+</p>
+
+<div class="room-options">
+
+<div class="room-card">
+
+<img src="room.png" alt="Deluxe Ocean Suite">
+
+<h3>Deluxe Ocean Suite</h3>
+
+<span>120m² • Ocean View • 2 Guests</span>
+
+<p>$899 / Night</p>
+
+</div>
+
+<div class="room-card">
+
+<img src="room2.png" alt="Beachfront Villa">
+
+<h3>Beachfront Villa</h3>
+
+<span>180m² • Private Pool • 4 Guests</span>
+
+<p>$1299 / Night</p>
+
+</div>
+
+<div class="room-card">
+
+<img src="room3.png" alt="Presidential Villa">
+
+<h3>Presidential Villa</h3>
+
+<span>350m² • Butler Service • 6 Guests</span>
+
+<p>$2499 / Night</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="booking-form-box">
+
+<form id="bookingForm">
+
+<div class="form-group">
+
+<input type="text"
+placeholder="Full Name"
+required>
+
+</div>
+
+<div class="form-group">
+
+<input type="email"
+placeholder="Email Address"
+required>
+
+</div>
+
+<div class="form-group">
+
+<div class="phone-group">
+
+    <input
+type="tel"
+id="phone"
+placeholder="Phone Number"
+required>
+
+</div>
+
+</div>
+
+<div class="form-row">
+
+<input type="date" id="checkin" required>
+
+<input type="date" id="checkout" required>
+
+</div>
+
+<div class="form-row">
+
+<input type="number"
+placeholder="Guests"
+required>
+
+<select id="roomType">
+
+<option value="" selected disabled>
+Select Room
+</option>
+
+<option value="Deluxe Ocean Suite">
+Deluxe Ocean Suite
+</option>
+
+<option value="Beachfront Villa">
+Beachfront Villa
+</option>
+
+<option value="Presidential Villa">
+Presidential Villa
+</option>
+
+</select>
+
+</div>
+
+<textarea
+placeholder="Special Requests"
+rows="5">
+</textarea>
+
+<div class="price-box">
+
+<h3>Total Estimate</h3>
+
+<p id="price">
+Choose a Room
+</p>
+
+</div>
+
+<button
+type="submit"
+class="book-btn"
+disabled>
+
+Book Now
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="success-modal" id="successModal">
+
+<div class="success-box">
+
+<div class="success-icon">✓</div>
+
+<h2>Booking Confirmed</h2>
+
+<p>
+Your reservation request has been submitted successfully.
+Our concierge team will contact you shortly.
+</p>
+
+<button id="closeModal">
+Continue
+</button>
+
+</div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@23.8.0/build/js/intlTelInput.min.js"></script>
+
+<script src="booking.js"></script>
+
+</body>
+
+</html>
